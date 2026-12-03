@@ -11,6 +11,7 @@ I began programming shortly before the emergence of generative AI, and have sinc
 ### 📫 Social
 
 <a href="https://github.com/teerapatwork-code"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/teerapat-assanee-6087b53b5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 ### 📊 GitHub stats
 

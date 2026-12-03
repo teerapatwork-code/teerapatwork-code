@@ -28,7 +28,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=donut&langs_count=6&hide_border=true&bg_color=0b1026&title_color=ffd36b&text_color=e8e6df&exclude_repo=markitdown,hermes,ponytail
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Commit cards
         run: |
