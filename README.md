@@ -23,7 +23,7 @@ I began programming shortly before the emergence of generative AI, and have sinc
 ### <img src="assets/icons/data.svg" width="24" height="24" /> Data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,postgres" alt="Python, PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=py,r,postgres" alt="Python, R, PostgreSQL" />
   <br />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/DuckDB-1B1B25?style=flat-square&logo=duckdb&logoColor=FFD36B" alt="DuckDB" />
@@ -39,9 +39,11 @@ I began programming shortly before the emergence of generative AI, and have sinc
 ### <img src="assets/icons/ai.svg" width="24" height="24" /> AI pair-programming
 
 <p>
-  <img src="https://img.shields.io/badge/Claude-1B1B25?style=flat-square&logo=claude&logoColor=D97757" alt="Claude" />
-  <img src="https://img.shields.io/badge/ChatGPT-1B1B25?style=flat-square" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-1B1B25?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="assets/icons/ai/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="assets/icons/ai/chatgpt.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
+  <img src="assets/icons/ai/copilot.svg" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
+  <img src="assets/icons/ai/gemini.svg" width="48" height="48" alt="Gemini" title="Gemini" />
+  <img src="assets/icons/ai/hermes.svg" width="48" height="48" alt="Hermes Agent (Nous Research)" title="Hermes Agent (Nous Research)" />
 </p>
 
 ### <img src="assets/icons/learning.svg" width="24" height="24" /> Learning
