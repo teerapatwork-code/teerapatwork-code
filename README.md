@@ -23,7 +23,7 @@ I began programming shortly before the emergence of generative AI, and have sinc
 ### <img src="assets/icons/data.svg" width="24" height="24" /> Data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,r,postgres" alt="Python, R, PostgreSQL" />
+  <img src="assets/icons/stack-data.svg" height="48" alt="Python, R, PostgreSQL" />
   <br />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/DuckDB-1B1B25?style=flat-square&logo=duckdb&logoColor=FFD36B" alt="DuckDB" />
@@ -34,12 +34,12 @@ I began programming shortly before the emergence of generative AI, and have sinc
 
 ### <img src="assets/icons/web.svg" width="24" height="24" /> Web
 
-<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" alt="TypeScript, React, Vite, Tailwind" />
+<img src="assets/icons/stack-web.svg" height="48" alt="TypeScript, React, Vite, Tailwind" />
 
 ### <img src="assets/icons/ai.svg" width="24" height="24" /> AI pair-programming
 
 <p>
-  <img src="assets/icons/ai-tools.svg" height="48" alt="Claude, ChatGPT, GitHub Copilot, Gemini, Hermes Agent" />
+  <img src="assets/icons/stack-ai.svg" height="48" alt="Claude, ChatGPT, GitHub Copilot, Gemini, Hermes Agent" />
 </p>
 
 ### <img src="assets/icons/learning.svg" width="24" height="24" /> Learning
