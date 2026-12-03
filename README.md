@@ -22,7 +22,7 @@ I began programming shortly before the emergence of generative AI, and have sinc
 
 ### <img src="assets/icons/data.svg" width="24" height="24" /> Data
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=py,r,postgres" alt="Python, R, PostgreSQL" />
   <br />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
@@ -34,23 +34,17 @@ I began programming shortly before the emergence of generative AI, and have sinc
 
 ### <img src="assets/icons/web.svg" width="24" height="24" /> Web
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" alt="TypeScript, React, Vite, Tailwind" />
-</p>
+<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" alt="TypeScript, React, Vite, Tailwind" />
 
 ### <img src="assets/icons/ai.svg" width="24" height="24" /> AI pair-programming
 
-<p align="center">
-  <img src="assets/icons/ai/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
-  <img src="assets/icons/ai/chatgpt.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
-  <img src="assets/icons/ai/copilot.svg" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
-  <img src="assets/icons/ai/gemini.svg" width="48" height="48" alt="Gemini" title="Gemini" />
-  <img src="assets/icons/ai/hermes.svg" width="48" height="48" alt="Hermes Agent (Nous Research)" title="Hermes Agent (Nous Research)" />
+<p>
+  <img src="assets/icons/ai-tools.svg" height="48" alt="Claude, ChatGPT, GitHub Copilot, Gemini, Hermes Agent" />
 </p>
 
 ### <img src="assets/icons/learning.svg" width="24" height="24" /> Learning
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Machine_Learning-scikit--learn_·_PyTorch-FF6B7A?style=flat-square&logo=pytorch&logoColor=white" alt="Machine Learning: scikit-learn, PyTorch" />
   <img src="https://img.shields.io/badge/AI_Inference-Hugging_Face_·_Ollama-FF6B7A?style=flat-square&logo=huggingface&logoColor=white" alt="AI Inference: Hugging Face, Ollama" />
 </p>
