@@ -15,6 +15,7 @@ I began programming shortly before the emergence of generative AI, and have sinc
 ### 📊 GitHub stats
 
 <p align="center">
+  <img src="profile/stats.svg" alt="GitHub stats" height="170" />
   <img src="profile/top-langs.svg" alt="Top languages" height="170" />
 </p>
 
