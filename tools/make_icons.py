@@ -1,4 +1,3 @@
-"""Pixel heading icons matching the banner palette. Usage: python make_icons.py <out_dir>"""
 import os
 import sys
 
@@ -35,7 +34,7 @@ ICONS = {
 out_dir = sys.argv[1]
 os.makedirs(out_dir, exist_ok=True)
 for name, rows in ICONS.items():
-    while rows[-1].strip(".") == "":  # sit the drawing on the bottom edge = text baseline
+    while rows[-1].strip(".") == "":
         rows = ["." * 12] + rows[:-1]
     assert len(rows) == 12 and all(len(r) == 12 for r in rows), name
     rects = "".join(

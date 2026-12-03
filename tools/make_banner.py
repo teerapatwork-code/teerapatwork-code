@@ -1,4 +1,3 @@
-﻿"""Generate the pixel-art night-street banner SVG. Usage: python make_banner.py <out.svg>"""
 import random
 import sys
 
@@ -6,7 +5,6 @@ W, H = 1200, 340
 out = []
 add = out.append
 
-# --- character sprite (chibi, based on the reference photo) ---
 SPRITE = [
     "......KKKKKKKK......",
     "....KKHHHHHHHHKK....",
@@ -17,7 +15,7 @@ SPRITE = [
     ".KHHHSHHHHHSHHHSHHK.",
     ".KHHSSSHSSSSHSSSSHK.",
     ".KHSSSSSSSSSSSSSSHK.",
-    ".KHSSSSSSSSSSSSSSHK.",  # eye rows: eyes drawn separately so they can blink
+    ".KHSSSSSSSSSSSSSSHK.",
     ".KHSSSSSSSSSSSSSSHK.",
     ".KHSpSSSSSSSSSSpSHK.",
     "..KSSSSSSKKSSSSSSK..",
@@ -49,7 +47,6 @@ COLORS = {
 assert all(len(r) == 20 for r in SPRITE), "sprite rows must be 20 wide"
 assert set("".join(SPRITE)) <= set(COLORS) | {"."}
 
-# --- 5x7 pixel font, only the letters the title needs ---
 FONT = {
     "T": ["#####", "..#..", "..#..", "..#..", "..#..", "..#..", "..#.."],
     "E": ["#####", "#....", "#....", "####.", "#....", "#....", "#####"],
@@ -83,14 +80,12 @@ add("""<defs>
 </style></defs>""")
 rect(0, 0, W, H, "url(#sky)")
 
-# stars
 for i in range(60):
     x, y = rng.randrange(0, W, 4), rng.randrange(0, 150, 4)
     s = rng.choice([3, 3, 4])
     delay = f' style="animation-delay:-{rng.uniform(0, 3):.1f}s"'
     rect(x, y, s, s, "#e8ecff", f' class="tw"{delay}' if i % 3 == 0 else ' opacity="0.7"')
 
-# skyline with windows
 x = 0
 while x < W:
     bw, bh = rng.randrange(60, 140, 8), rng.randrange(90, 200, 8)
@@ -104,19 +99,16 @@ while x < W:
                 rect(wx, wy, 6, 8, rng.choice(["#ffd36b", "#ffb86b", "#9fd3ff"]), cls + delay)
     x += bw
 
-# ground: sidewalk + curb
 rect(0, 290, W, 50, "#22253a")
 rect(0, 290, W, 4, "#34384f")
 for gx in range(0, W, 64):
     rect(gx, 314, 32, 3, "#2c3046")
 
-# street lamp (right)
 add('<circle cx="1080" cy="120" r="110" fill="url(#lampGlow)" shape-rendering="auto"/>')
 rect(1076, 120, 8, 170, "#3a3f55")
 rect(1056, 112, 48, 8, "#3a3f55")
 rect(1060, 120, 24, 8, "#ffe7a8")
 
-# sign: glow, pole, board, title, subtitle
 add('<ellipse cx="330" cy="140" rx="300" ry="120" fill="url(#signGlow)" class="neon" shape-rendering="auto"/>')
 rect(120, 210, 10, 80, "#9aa0b4")
 rect(100, 58, 460, 160, "#14141c")
@@ -132,7 +124,6 @@ for ch in "TEERAPAT":
 add('<text x="330" y="190" text-anchor="middle" font-family="Consolas, \'Courier New\', monospace" '
     'font-size="24" font-weight="700" fill="#3b3b52" letter-spacing="2">built alongside AI</text>')
 
-# character
 P, ox, oy = 8, 790, 290 - len(SPRITE) * 8
 for ry, row in enumerate(SPRITE):
     for rx, c in enumerate(row):
@@ -143,7 +134,6 @@ for ex in (5, 6, 13, 14):
     for ey in (9, 10):
         rect(ox + ex * P, oy + ey * P, P, P, COLORS["K"])
 add("</g>")
-# shadow under feet
 rect(ox + 3 * P, 290, 14 * P, 4, "#14141c", ' opacity="0.5"')
 
 add("</svg>")
