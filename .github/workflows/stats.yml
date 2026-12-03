@@ -1,4 +1,4 @@
-name: Update stats cards
+﻿name: Update stats cards
 
 on:
   schedule:
@@ -12,13 +12,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Stats card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0b1026&title_color=ffd36b&text_color=e8e6df&icon_color=ff6b7a&exclude_repo=markitdown,hermes,ponytail
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0b1026&title_color=ffd36b&text_color=e8e6df&icon_color=ff6b7a&exclude_repo=markitdown,hermes,ponytail
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
