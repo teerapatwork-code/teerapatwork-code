@@ -1,4 +1,4 @@
-﻿## Hello World 🌍
+## Hello World 🌍
 
 <p align="center">
   <img src="assets/banner.svg" alt="Pixel-art night street: a character in a grey jacket stands beside a lit sign reading TEERAPAT, built alongside AI." width="100%" />
@@ -8,19 +8,19 @@ I began programming shortly before the emergence of generative AI, and have sinc
 
 ✨ Beyond data, I'm interested in AI engineering, system architecture, and building tools that solve real business problems.
 
-### 📫 Social
+### <img src="assets/icons/social.svg" width="24" height="24" /> Social
 
 <a href="https://github.com/teerapatwork-code"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/teerapat-assanee-6087b53b5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-### 📊 GitHub stats
+### <img src="assets/icons/stats.svg" width="24" height="24" /> GitHub stats
 
 <p align="center">
   <img src="profile/stats.svg" alt="GitHub stats" height="170" />
   <img src="profile/top-langs.svg" alt="Top languages" height="170" />
 </p>
 
-### 📊 Data
+### <img src="assets/icons/data.svg" width="24" height="24" /> Data
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,postgres" alt="Python, PostgreSQL" />
@@ -32,11 +32,11 @@ I began programming shortly before the emergence of generative AI, and have sinc
   <img src="https://img.shields.io/badge/Looker_Studio-1B1B25?style=flat-square&logo=looker&logoColor=4285F4" alt="Looker Studio" />
 </p>
 
-### 🌐 Web
+### <img src="assets/icons/web.svg" width="24" height="24" /> Web
 
 <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" alt="TypeScript, React, Vite, Tailwind" />
 
-### 🤖 AI pair-programming
+### <img src="assets/icons/ai.svg" width="24" height="24" /> AI pair-programming
 
 <p>
   <img src="https://img.shields.io/badge/Claude-1B1B25?style=flat-square&logo=claude&logoColor=D97757" alt="Claude" />
@@ -44,18 +44,18 @@ I began programming shortly before the emergence of generative AI, and have sinc
   <img src="https://img.shields.io/badge/GitHub_Copilot-1B1B25?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </p>
 
-### 🌱 Learning
+### <img src="assets/icons/learning.svg" width="24" height="24" /> Learning
 
 <p>
   <img src="https://img.shields.io/badge/Machine_Learning-scikit--learn_·_PyTorch-FF6B7A?style=flat-square&logo=pytorch&logoColor=white" alt="Machine Learning: scikit-learn, PyTorch" />
   <img src="https://img.shields.io/badge/AI_Inference-Hugging_Face_·_Ollama-FF6B7A?style=flat-square&logo=huggingface&logoColor=white" alt="AI Inference: Hugging Face, Ollama" />
 </p>
 
-### 🧭 How I build
+### <img src="assets/icons/build.svg" width="24" height="24" /> How I build
 
 `Domain problem` → `Data` → `Architecture choice` → `Build with AI` → `Ship`
 
-### 🐍 Contribution snake
+### <img src="assets/icons/snake.svg" width="24" height="24" /> Contribution snake
 
 <p align="center">
   <picture>
