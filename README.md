@@ -1,38 +1,57 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,50:ff3d77,100:7b2ff7&height=200&section=header&text=Hi,%20I'm%20Teerapat%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="banner" />
-</p>
-
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://github.com/teerapatwork-code">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=FF3D77&center=true&vCenter=true&width=600&lines=Frontend+Developer;Building+fun+web+apps+with+React;Always+learning+something+new+%F0%9F%9A%80" alt="typing" />
-  </a>
+  <img src="assets/banner.svg" alt="Pastel sky with drifting clouds over green hills and a lone tree — Inspired by curiosity, built alongside AI." width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=teerapatwork-code&color=ff3d77&style=flat-square&label=Profile+views" alt="profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5E9A4F&center=true&vCenter=true&width=640&lines=Data+%C3%97+AI+%C3%97+Domain+Knowledge;Choosing+the+right+stack+for+the+problem;Learning+and+building+alongside+AI+%F0%9F%8C%B1" alt="Data × AI × Domain Knowledge" />
 </p>
-
----
-
-### 🧑‍💻 About me
-
-- 🔭 I'm currently working on **web apps with React + Vite + Tailwind**
-- 🌱 I'm currently learning **new tools and AI-powered workflows**
-- ⚡ Fun fact: **I love turning raw data into beautiful websites**
-
-### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,nodejs,html,css,git,github,vscode,figma&perline=6" alt="tech stack" />
+  <img src="https://komarev.com/ghpvc/?username=teerapatwork-code&color=7fb069&style=flat-square&label=Profile+views" alt="profile views" />
 </p>
 
-### 📫 Connect with me
+### 🍃 About me
 
-<p align="center">
-  <a href="https://github.com/teerapatwork-code"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+I began programming shortly before the emergence of generative AI, and have since developed my skills alongside it. I combine domain knowledge with AI-assisted development, approaching each project with an architectural mindset — selecting the most appropriate technology stack for the problem rather than following trends.
+
+### 🧭 How I build
+
+`Domain problem` → `Data` → `Architecture choice` → `Build with AI` → `Ship`
+
+### 📊 Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,postgres" alt="Python, PostgreSQL" />
+  <br />
+  <img src="https://img.shields.io/badge/pandas-5E9A4F?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/DuckDB-5E9A4F?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/Jupyter-5E9A4F?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Streamlit-5E9A4F?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Looker_Studio-5E9A4F?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio" />
 </p>
+
+### 🌐 Web
+
+<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind" alt="TypeScript, React, Vite, Tailwind" />
+
+### 🤖 AI pair-programming
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-4A90B8?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-4A90B8?style=flat-square" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-4A90B8?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+</p>
+
+### 🌱 Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-scikit--learn_·_PyTorch-C08A4E?style=flat-square&logo=pytorch&logoColor=white" alt="Machine Learning: scikit-learn, PyTorch" />
+  <img src="https://img.shields.io/badge/AI_Inference-Hugging_Face_·_Ollama-C08A4E?style=flat-square&logo=huggingface&logoColor=white" alt="AI Inference: Hugging Face, Ollama" />
+</p>
+
+### 📫 Connect
+
+<a href="https://github.com/teerapatwork-code"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 ### 🐍 Contribution snake
 
@@ -43,7 +62,6 @@
   </picture>
 </p>
 
-<!-- Footer wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:ff3d77,100:ff7a18&height=120&section=footer" alt="footer" />
+  <img src="assets/footer.svg" alt="" width="100%" />
 </p>

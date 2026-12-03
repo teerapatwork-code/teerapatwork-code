@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Rolling green hills">
+  <path d="M0 60 C160 30 320 40 470 55 C620 70 760 30 930 38 C1050 44 1130 55 1200 50 L1200 110 L0 110 Z" fill="#a9cf95"/>
+  <path d="M0 80 C140 58 300 66 450 78 C600 90 700 66 830 62 C960 58 1090 72 1200 68 L1200 110 L0 110 Z" fill="#7fb069"/>
+  <path d="M0 98 C200 86 420 88 600 94 C760 100 960 84 1200 90 L1200 110 L0 110 Z" fill="#5e9a4f"/>
+</svg>
